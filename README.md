@@ -84,7 +84,6 @@ make sim-setup
 colcon build --packages-select drone_system
 source install/setup.bash
 
-🛠️ Tech Stack
 
 
 
@@ -122,9 +121,6 @@ source install/setup.bash
 
 
 
-LayerTechnologyFlight ControllerPX4, ArduPilotOnboard ComputerRaspberry Pi 5 / Nvidia Jetson OrinVision & AIOpenCV, YOLOv8, TensorRTCommunicationMAVSDK-Python, ZeroMQ, WebRTCGround ControlPyQt5 custom dashboard + QGroundControlCloud BackendFastAPI, MongoDB, Redis, AWS S3SimulationGazebo, AirSim, jMAVSim
-
-📊 Performance
 
 
 
